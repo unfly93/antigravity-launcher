@@ -1,0 +1,17 @@
+{
+  "exePath": "",
+  "wslDataDir": "Antigravity-wsl",
+  "proxy": {
+    "enabled": false,
+    "scheme": "http",
+    "host": "127.0.0.1",
+    "port": 10808,
+    "noProxy": "localhost,127.0.0.1,::1"
+  },
+  "wsl": {
+    "disableGpuInAll": true,
+    "windowWaitTimeoutSec": 20,
+    "hideDelaySec": 3,
+    "gracefulCloseTimeoutMs": 5000
+  }
+}

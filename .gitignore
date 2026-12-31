@@ -1,0 +1,14 @@
+# Local isolated Antigravity user-data directories (contains auth/session/cache)
+Antigravity-wsl/
+Antigravity-win/
+.gemini/
+
+# Local personal config overrides & machine-specific shortcuts
+config.local.json
+*.lnk
+
+# OS & log files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
